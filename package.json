@@ -1,0 +1,29 @@
+{
+  "name": "shipgate-forge",
+  "version": "1.0.0",
+  "description": "ShipGate — Context-Aware Release & Dependency Readiness Copilot for Jira & Rovo on Atlassian Forge",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "forge lint",
+    "forge:deploy": "forge deploy",
+    "forge:install": "forge install"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.1",
+    "@forge/bridge": "^5.11.0",
+    "@forge/kvs": "^2.1.5",
+    "@forge/react": "^12.6.2",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@forge/cli": "^16.2.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
